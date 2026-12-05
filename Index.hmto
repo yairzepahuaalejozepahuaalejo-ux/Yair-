@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La planta Árnica</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8ed;
+    color: #34452f;
+    line-height: 1.7;
+}
+
+header {
+    background: #315c36;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+nav {
+    background: #e5efda;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #315c36;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+.portada {
+    text-align: center;
+    padding: 25px;
+}
+
+.portada img {
+    width: 90%;
+    max-width: 900px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.portada h2 {
+    color: #315c36;
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+.contenido {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.seccion {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+h2 {
+    color: #477b3e;
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #315c36;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+img {
+    max-width: 100%;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .portada img {
+        height: 260px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌼 La Planta Árnica 🌼</h1>
+    <p>Conociendo una planta de uso tradicional</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#descripcion">Descripción</a>
+    <a href="#propiedades">Propiedades</a>
+    <a href="#usos">Usos</a>
+    <a href="#cuidados">Cuidados</a>
+    <a href="#conclusion">Conclusión</a>
+</nav>
+
+<section class="portada" id="inicio">
+
+    <img
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Flor_de_Arnica_Montana.jpg?width=1400"
+    alt="Fotografía real de una flor de árnica">
+
+    <h2>Árnica: una planta de gran importancia</h2>
+
+    <p>
+    Descubre sus características, propiedades,
+    importancia y usos tradicionales.
+    </p>
+
+    <small>
+    Fotografía: CerroSeler, Wikimedia Commons,
+    licencia CC BY 4.0.
+    </small>
+
+</section>
+
+<main class="contenido">
+
+<section class="seccion" id="descripcion">
+    <h2>1. ¿Qué es el Árnica?</h2>
+
+    <p>
+    El árnica es una planta herbácea conocida por sus
+    flores amarillas y por su uso tradicional en la
+    medicina natural. Su nombre científico puede variar
+    dependiendo de la especie. En México destaca el
+    árnica mexicana, conocida como Heterotheca inuloides.
+    </p>
+</section>
+
+<section class="seccion">
+    <h2>2. Características principales</h2>
+
+    <ul>
+        <li>Sus flores suelen ser amarillas.</li>
+        <li>Tiene hojas verdes.</li>
+        <li>Es una planta herbácea.</li>
+        <li>Se utiliza tradicionalmente en remedios externos.</li>
+        <li>Puede crecer en diferentes ambientes según la especie.</li>
+    </ul>
+</section>
+
+<section class="seccion" id="propiedades">
+    <h2>3. Propiedades tradicionales</h2>
+
+    <p>
+    El árnica se ha utilizado tradicionalmente por sus
+    componentes naturales, especialmente en preparados
+    destinados al uso externo.
+    </p>
+
+    <ul>
+        <li>Uso tradicional para golpes y moretones.</li>
+        <li>Uso en preparados para molestias musculares.</li>
+        <li>Contiene diferentes compuestos vegetales.</li>
+    </ul>
+
+    <p>
+    <strong>Importante:</strong> No debe ingerirse.
+    Puede causar reacciones alérgicas y no debe aplicarse
+    sobre heridas abiertas. Su uso debe seguir las
+    indicaciones de un profesional de salud.
+    </p>
+</section>
+
+<section class="seccion" id="usos">
+    <h2>4. ¿Para qué se utiliza?</h2>
+
+    <p>
+    Tradicionalmente se utiliza en la elaboración de
+    pomadas, cremas, aceites y otros preparados de
+    aplicación externa.
+    </p>
+</section>
+
+<section class="seccion" id="cuidados">
+    <h2>5. Importancia y conservación</h2>
+
+    <p>
+    El árnica forma parte de los conocimientos
+    tradicionales sobre plantas medicinales.
+    Es importante evitar su recolección excesiva,
+    proteger su hábitat y permitir que las plantas
+    se reproduzcan naturalmente.
+    </p>
+</section>
+
+<section class="seccion" id="conclusion">
+    <h2>6. Conclusión</h2>
+
+    <p>
+    El árnica es una planta de gran importancia por
+    sus características naturales y sus usos
+    tradicionales. Conocerla nos ayuda a valorar
+    la biodiversidad y a comprender la importancia
+    de conservar los recursos naturales.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <h3>🌿 Proyecto escolar: La planta Árnica 🌿</h3>
+    <p>Conocer, valorar y cuidar la naturaleza.</p>
+</footer>
+
+</body>
+</html>
